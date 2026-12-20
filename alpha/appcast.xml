@@ -4,6 +4,26 @@
         <title>LUUZI</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 13:17:02 -0300</pubDate>
+            <sparkle:version>262</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>LUUZI 0.1.0.262</h2>
+<p>Apps que mudam de identificador a cada versão (como o Premiere Pro) são reconhecidos como o mesmo app: os ajustes e as regras de Ignorar passam para a versão nova quando ela abre</p>
+<p>Rolagem: novo motor Glide, com tela e ajustes próprios, e ajuste por dispositivo</p>
+<p>Menu da barra: lixeira para apagar a região, janela ou painel ignorado no app (o primeiro clique deixa a lixeira vermelha, o segundo apaga)</p>
+]]></description>
+            <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI-0.1.0.262.zip" length="7158829" type="application/octet-stream" sparkle:edSignature="T/bVyGrGHEQb1VlP2ssMF0gJK/xYW/ETjSgPsRvaQ5dXPrPmbpvCQpKZCRljfXYoy7lPm6So4EcIBLwT0jxpBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI262-237.delta" sparkle:deltaFrom="237" length="1220854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V3cUs2v2hUpJ/O6bmd6cc5Wt+1ZVk+I+mUQh0MFrqUjFwWsiXSQZumXJtnlXJk/IrI8QgPNRkEzEqCilTTjxBw=="/>
+                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI262-231.delta" sparkle:deltaFrom="231" length="1269526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WH0bx7O4m3lEVFP960dYTfs5XJWj0dcx4JlzrX892uCgGJ7s5SPi5ffbt1WeArZHOyiyybkGSbVdalDKyM+nAA=="/>
+                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI262-228.delta" sparkle:deltaFrom="228" length="1338422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QXvFt9Wgjg8sGFzeASdC1IYrOe/T2sjU7QztSc1yH780g6MWQ7D/rouOojxBEZjR3QbJkwtbUkBiBx7fmuN1BQ=="/>
+                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI262-227.delta" sparkle:deltaFrom="227" length="1343646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ksxrHrknd+bpVZ3HCNmcQ3y88EeViYXKjAWW3DNtEDaZ6S9hdqy/7JsqZnBjn43Nzs15U4I3HQVlKKUcdm0CBA=="/>
+                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI262-225.delta" sparkle:deltaFrom="225" length="1396434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m/gJ70ynilwH5GECSsyiDRI+4IZHLBLX1JE1PBNS7pYXVbSQweG4nYo5Yf9VzjCVCHY1yaWFNjy4xnoiGFJMCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 17 Nov 2026 10:33:09 -0300</pubDate>
             <sparkle:version>237</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -177,24 +197,6 @@
                 <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI221-220.delta" sparkle:deltaFrom="220" length="3934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jN1vaoKYirbpwJD2VxCGnddx9fDzm0Alz2XtEJTYlX36OBAHSSEEPs0rYbHH14ll3cjyKwUmz1hfHh9q46LQAQ=="/>
                 <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI221-219.delta" sparkle:deltaFrom="219" length="631018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tBbZ9VN7xknG8p6MSORKiLHpn1nvYXy5NHNStTxEyF9EHehJImHDtLyOYygxn4txL/ObGCyyRFezmoH4rHV+AA=="/>
                 <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI221-194.delta" sparkle:deltaFrom="194" length="1148870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LeLAkBUOf7s1XwzZz131zV83YPugqCXuGl+bpiT3Hwja/iml/Eby6ya0LpGLwErQZ6tMpy/A6sSropII/pEkBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 09 Nov 2026 16:37:54 -0300</pubDate>
-            <sparkle:version>220</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>LUUZI 0.1.0.220</h2>
-<p>Segurança reforçada: os botões do mouse só abrem aplicativos de verdade. Se um arquivo de ajustes importado apontar para um script ou programa que não é um app, o LUUZI bloqueia e avisa.</p>
-<p>Importar ajustes ficou mais seguro: o LUUZI só aceita arquivos de ajustes comuns, de até 5 MB.</p>
-<p>Os registros de erros do LUUZI (pasta Logs/LUUZI) agora ficam visíveis só para você.</p>
-<p>O LUUZI deixa explícito que não aceita conexões sem HTTPS.</p>
-]]></description>
-            <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI-0.1.0.220.zip" length="6950644" type="application/octet-stream" sparkle:edSignature="OHGdqay90vIt6p4p6nm+Zbe64Jqrgj2dU1aYhV/scVtQyk5mHiHLqTH8S9IcNmpKDCDZ/2WHY9mxTZuspCaYAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI220-219.delta" sparkle:deltaFrom="219" length="631714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mEq2rz04ewh5gsijSZU0T7j0hHgIYUV1iziDFkHP6yZkl9LwXCZpQ6QvzhE79hzYUv8J9xWIfc6zQgicO8reBA=="/>
-                <enclosure url="https://efieli.github.io/luuzi-releases/alpha/LUUZI220-194.delta" sparkle:deltaFrom="194" length="1148526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q95KMiKKajyGxm8HNEY2dLft6EnMjVwy5AGFdID1/JteBs3Ad/1M6Ws3n+T4Afxsz9c5DTQRF5ducmhM08ccDQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
